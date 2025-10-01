@@ -1,0 +1,37 @@
+# Ignore everything by default
+*
+
+# Core window manager and desktop components
+!hypr/
+!waybar/
+!waybar-backup/
+!mako/
+!swayosd/
+
+# Essential system config
+!starship.toml
+!mimeapps.list
+!user-dirs.dirs
+!user-dirs.locale
+
+# Terminal configuration (core)
+!alacritty/
+!kitty/
+
+# Development essentials
+!nvim/
+!git/
+
+# Font configuration
+!fontconfig/
+!omarchy.ttf
+
+# Keep this gitignore file
+!.gitignore
+
+# Still ignore cache/logs within kept directories
+*/cache/
+*/logs/
+*/Cache/
+*/Logs/
+*/.cache/
