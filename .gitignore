@@ -29,9 +29,28 @@
 # Keep this gitignore file
 !.gitignore
 
+# Documentation and screenshots
+!README.md
+!setup.png
+!*.png
+!*.jpg
+!*.jpeg
+!screenshots/
+
 # Still ignore cache/logs within kept directories
 */cache/
 */logs/
 */Cache/
 */Logs/
 */.cache/
+
+# Ignore common temporary and system files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.bak
+*.backup
